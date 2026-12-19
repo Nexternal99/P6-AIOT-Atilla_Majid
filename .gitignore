@@ -1,0 +1,15 @@
+# Rahasia
+.env
+.streamlit/secrets.toml
+
+# Lingkungan Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Indeks vektor (dibuat otomatis saat aplikasi dijalankan)
+.chroma/
+
+# Lain-lain
+.DS_Store
