@@ -66,7 +66,7 @@ Catatan: saat pertama kali dijalankan, model embedding (sekitar 470 MB) diunduh 
    Jawaban menyertakan rujukan seperti [1] dan panel **Sumber dokumen** yang menampilkan nama file, bagian, dan cuplikan teks.
 
 2. **Informasi tidak tersedia**
-   - "Bagaimana cara merawat anggrek bulan?"
+   - "Bagaimana cara merawat bonsai beringin?"
    - "Berapa dosis pupuk untuk tanaman padi di sawah?"
 
    Aplikasi mengatakan bahwa informasinya tidak ada di dokumen, tanpa mengarang.
