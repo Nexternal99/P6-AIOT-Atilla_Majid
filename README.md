@@ -101,4 +101,10 @@ API key hanya ada di `.env`, yang sudah dikecualikan lewat `.gitignore`. Jangan 
 
 ## Screenshot demo
 
-Melakukan 3 kali uji coba dengan hasil : Sesuai sumber, tidak ada sumber, diluar topik.
+**Jawaban dengan sumber dokumen (lidah mertua) dan informasi tidak tersedia (bonsai)**
+
+![Jawaban dengan sumber dan informasi tidak tersedia](screenshots/01-jawaban-sumber-dan-tidak-tersedia.png)
+
+**Informasi tidak tersedia dan pertanyaan di luar topik (presiden)**
+
+![Informasi tidak tersedia dan di luar topik](screenshots/02-tidak-tersedia-dan-di-luar-topik.png)
