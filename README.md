@@ -98,3 +98,7 @@ Taruh file `.md` atau `.txt` baru di folder `data/`. Indeks dibangun ulang otoma
 ## Keamanan
 
 API key hanya ada di `.env`, yang sudah dikecualikan lewat `.gitignore`. Jangan mengunggah `.env` ke GitHub.
+
+## Screenshot demo
+
+Melakukan 3 kali uji coba dengan hasil : Sesuai sumber, tidak ada sumber, diluar topik.
